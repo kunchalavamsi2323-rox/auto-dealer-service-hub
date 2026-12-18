@@ -7,7 +7,7 @@ These are structural wireframes; the responsive React UI is the high-fidelity im
 ┌───────────────┬──────────────────────────────────────────────┐
 │ AutoCare      │ Vehicle care, made simple.              [AS] │
 │ Overview      ├──────────────────────────────────────────────┤
-│ My vehicles   │ Good afternoon, Aarav.       [Book service]  │
+│ My vehicles   │ Good afternoon, Vamsi .       [Book service]  │
 │ Book service  │ ┌──────────┐ ┌──────────┐ ┌───────────────┐  │
 │ History       │ │ Vehicles │ │ Records  │ │ Upcoming      │  │
 │ Profile       │ └──────────┘ └──────────┘ └───────────────┘  │

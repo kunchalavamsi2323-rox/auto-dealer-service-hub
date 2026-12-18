@@ -45,7 +45,7 @@ Start React/Vite in terminal 2:
 npm run dev
 ```
 
-Open the local URL printed by Vite (normally `http://localhost:5173`). Keep both terminals running. The default demo customer is Aarav Sharma (`u1`). The advisor page is a demo view, not a secured production admin area.
+Open the local URL printed by Vite (normally `http://localhost:5173`). Keep both terminals running. The default demo customer is Vamsi   k (`u1`). The advisor page is a demo view, not a secured production admin area.
 
 ## Mock API endpoints
 

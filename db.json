@@ -11,6 +11,6 @@
     {"id":"s4","vehicleId":"v2","date":"2026-03-19","service":"Chain maintenance","dealer":"AutoCare Dwarka","amount":850,"status":"Completed","notes":""}
   ],
   "appointments": [],
-  "users": [{"id":"u1","name":"Aarav Sharma","email":"aarav@example.com","phone":"9876543210","role":"customer","city":"Delhi"},{"id":"u2","name":"A very long customer display name that tests responsive layouts and text wrapping","email":"longname@example.com","phone":"9999999999","role":"customer","city":"Delhi"}],
+  "users": [{"id":"u1","name":"Vamsi   k","email":"Vamsi @example.com","phone":"9876543210","role":"customer","city":"Delhi"},{"id":"u2","name":"A very long customer display name that tests responsive layouts and text wrapping","email":"longname@example.com","phone":"9999999999","role":"customer","city":"Delhi"}],
   "dealers": [{"id":"d1","name":"AutoCare Connaught Place","area":"Central Delhi","address":"12A, Barakhamba Road, New Delhi","hours":"9:00 AM – 7:00 PM"},{"id":"d2","name":"AutoCare Rohini","area":"North Delhi","address":"Sector 7, Rohini, New Delhi","hours":"9:30 AM – 6:30 PM"},{"id":"d3","name":"AutoCare Dwarka","area":"South-West Delhi","address":"Sector 12, Dwarka, New Delhi","hours":"9:00 AM – 7:00 PM"}]
 }
