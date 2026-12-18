@@ -3,7 +3,31 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "scripts": {"dev":"vite","build":"vite build","preview":"vite preview","api":"json-server --watch db.json --port 3001","test":"vitest run","test:watch":"vitest","test:coverage":"vitest run --coverage"},
-  "dependencies": {"@vitejs/plugin-react":"latest","vite":"latest","react":"latest","react-dom":"latest","react-router-dom":"latest","lucide-react":"^0.468.0"},
-  "devDependencies": {"@testing-library/jest-dom":"^6.6.3","@testing-library/react":"^16.1.0","@testing-library/user-event":"^14.5.2","@types/react":"latest","@types/react-dom":"latest","jsdom":"^25.0.1","json-server":"^1.0.0-beta.3","vitest":"^2.1.8"}
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "api": "json-server --watch db.json --port 3001",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "json-server": "^1.0.0-beta.15",
+    "lucide-react": "^0.468.0",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.1.0",
+    "@testing-library/user-event": "^14.5.2",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "jsdom": "^25.0.1",
+    "vitest": "^2.1.8"
+  }
 }
