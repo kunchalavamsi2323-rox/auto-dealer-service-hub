@@ -1,0 +1,16 @@
+{
+  "vehicles": [
+    {"id":"v1","ownerId":"u1","name":"Honda Activa 6G","registration":"DL 8S AB 1234","type":"Scooter","year":2022,"odometer":12450,"image":"https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=900","status":"Active"},
+    {"id":"v2","ownerId":"u1","name":"Royal Enfield Classic 350","registration":"DL 3C XY 7788","type":"Motorcycle","year":2021,"odometer":21800,"image":"","status":"Active"},
+    {"id":"v3","ownerId":"u2","name":"TVS Jupiter ZX – Limited Anniversary Edition with Extra Long Variant Name","registration":"DL 4C LM 9001","type":"Scooter","year":2024,"odometer":3200,"image":null,"status":"Active"}
+  ],
+  "services": [
+    {"id":"s1","vehicleId":"v1","date":"2026-11-14","service":"Periodic service","dealer":"AutoCare Connaught Place","amount":1450,"status":"Completed","notes":"Engine oil and general inspection"},
+    {"id":"s2","vehicleId":"v1","date":"2026-07-02","service":"Brake inspection","dealer":"AutoCare Rohini","amount":650,"status":"Completed","notes":"Front brake adjustment"},
+    {"id":"s3","vehicleId":"v2","date":"2026-12-22","service":"General service","dealer":"AutoCare Dwarka","amount":0,"status":"Upcoming","notes":"Customer requested morning slot"},
+    {"id":"s4","vehicleId":"v2","date":"2026-03-19","service":"Chain maintenance","dealer":"AutoCare Dwarka","amount":850,"status":"Completed","notes":""}
+  ],
+  "appointments": [],
+  "users": [{"id":"u1","name":"Aarav Sharma","email":"aarav@example.com","phone":"9876543210","role":"customer","city":"Delhi"},{"id":"u2","name":"A very long customer display name that tests responsive layouts and text wrapping","email":"longname@example.com","phone":"9999999999","role":"customer","city":"Delhi"}],
+  "dealers": [{"id":"d1","name":"AutoCare Connaught Place","area":"Central Delhi","address":"12A, Barakhamba Road, New Delhi","hours":"9:00 AM – 7:00 PM"},{"id":"d2","name":"AutoCare Rohini","area":"North Delhi","address":"Sector 7, Rohini, New Delhi","hours":"9:30 AM – 6:30 PM"},{"id":"d3","name":"AutoCare Dwarka","area":"South-West Delhi","address":"Sector 12, Dwarka, New Delhi","hours":"9:00 AM – 7:00 PM"}]
+}
